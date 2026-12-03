@@ -1,0 +1,30 @@
+Captured command output from the troubleshooting conversation.
+The enable command and status check were posted in separate messages.
+No recovery password or recovery key ID is included.
+
+C:\Windows\System32>manage-bde -protectors -enable C:
+BitLocker Drive Encryption: Configuration Tool version 10.0.26100
+Copyright (C) 2013 Microsoft Corporation. All rights reserved.
+
+Key protectors are enabled for volume C:.
+
+C:\Windows\System32>manage-bde -status C:
+BitLocker Drive Encryption: Configuration Tool version 10.0.26100
+Copyright (C) 2013 Microsoft Corporation. All rights reserved.
+
+Volume C: [OS]
+[OS Volume]
+
+    Size:                 924.43 GB
+    BitLocker Version:    2.0
+    Conversion Status:    Used Space Only Encrypted
+    Percentage Encrypted: 100.0%
+    Encryption Method:    XTS-AES 128
+    Protection Status:    Protection On
+    Lock Status:          Unlocked
+    Identification Field: Unknown
+    Key Protectors:
+        Numerical Password
+        TPM
+
+C:\Windows\System32>
